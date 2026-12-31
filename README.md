@@ -21,7 +21,7 @@ Building full-stack AI applications, agentic workflows, and reliable data infras
 | Project | Highlights | Core Stack |
 | :--- | :--- | :--- |
 | **[RoleLens (职镜)](https://github.com/Wind-ljh/RoleLens)** | Full-stack AI career workspace featuring local resume privacy redaction, multi-source job aggregation, hybrid dense + lexical JD matching & highlighting, an AI copilot, and a curated interview question bank with review workflows. | `React` `TypeScript` `FastAPI` `PostgreSQL / pgvector` `bm25s` `Docker` |
-| **[S3 Cross-Cluster Reconciler](https://github.com/Wind-ljh/s3-cross-cluster-reconciler)** | Read-only heterogeneous S3 reconciler (MinIO → Ceph RGW) validated on 3.15M+ objects (28.18 TB). Features a decoupled dual-pool coordinator for true asymmetric concurrency, bounded in-flight window backpressure, prefix pruning, hourly sub-prefix sharding, and resumable JSONL checkpointing. | `Python` `boto3` `MinIO / Ceph RGW` `Bounded Backpressure` `Concurrency` |
+| **[S3 Cross-Cluster Reconciler](https://github.com/Wind-ljh/s3-cross-cluster-reconciler)** | Read-only heterogeneous S3 reconciler (MinIO → Ceph RGW) validated on 3.15M+ objects (28.18 TB). Features a decoupled dual-pool coordinator for true asymmetric concurrency, bounded in-flight window backpressure, prefix pruning & hourly sharding, cutoff-watermark filtering, and fingerprint-guarded JSONL checkpointing. | `Python` `boto3` `MinIO / Ceph RGW` `Bounded Backpressure` `Concurrency` |
 
 ---
 
